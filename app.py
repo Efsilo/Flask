@@ -4,9 +4,8 @@ from uuid import uuid4
 from flask_cors import CORS
 
 app = Flask(__name__)
-CORS(app)  # Разрешаем все CORS запросы
+CORS(app) 
 
-# Хранилище объявлений
 ads_storage = {}
 
 
@@ -84,7 +83,6 @@ def delete_ad(ad_id):
 
 @app.route('/')
 def index():
-    # ... (весь HTML код из предыдущего сообщения, который я давал)
     pass
 
 
